@@ -11,7 +11,7 @@ about/index.html        /about/  (founder page + contact form)
 404.html                Not-found page
 assets/                 site.css, site.js, favicon.svg
 robots.txt sitemap.xml llms.txt   For search and AI crawlers
-CNAME .nojekyll         GitHub Pages: serve on scrolltrace.in
+CNAME .nojekyll         GitHub Pages: serve on app.scrolltrace.in
 vercel.json             Vercel settings (ignored by GitHub Pages)
 ```
 
@@ -25,15 +25,15 @@ vercel.json             Vercel settings (ignored by GitHub Pages)
 ### Option B: GitHub Pages
 1. Push these files to the root of a GitHub repo.
 2. Repo **Settings → Pages → Build and deployment**: Source = *Deploy from a branch*, Branch = `main`, folder `/ (root)`.
-3. Custom domain: `scrolltrace.in` (the `CNAME` file already sets it). Tick **Enforce HTTPS** once it is available.
+3. Custom domain: `app.scrolltrace.in` (the `CNAME` file already sets it). Tick **Enforce HTTPS** once it is available.
 4. At your domain registrar, change DNS to GitHub Pages:
    - `A` records for `@`: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
    - `CNAME` for `www`: `<your-github-username>.github.io`
    - Remove the old records that point to Vercel.
 
 ### After going live
-- Google Search Console: add `scrolltrace.in`, submit `https://scrolltrace.in/sitemap.xml`.
-- Check https://scrolltrace.in/robots.txt and /sitemap.xml return content (both returned 404 before).
+- Google Search Console: add `app.scrolltrace.in`, submit `https://app.scrolltrace.in/sitemap.xml`.
+- Check https://app.scrolltrace.in/robots.txt and /sitemap.xml return content (both returned 404 before).
 - Test structured data at https://search.google.com/test/rich-results
 
 ## Preview locally

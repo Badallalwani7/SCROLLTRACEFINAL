@@ -26,4 +26,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://scrolltrace.in/sitemap.xml
+Sitemap: https://app.scrolltrace.in/sitemap.xml

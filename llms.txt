@@ -11,7 +11,7 @@ Key facts:
 - Scroll history is stored on the device; limited usage analytics go to Google Firebase. See privacy page.
 
 ## Pages
-- [How it works](https://scrolltrace.in/how-it-works/): what is counted, how time is estimated, limitations
-- [Privacy and permissions](https://scrolltrace.in/privacy/): what the app can see, stores and sends
-- [Compare](https://scrolltrace.in/compare/): ScrollTrace vs Shortstop, one sec, ScreenZen and Digital Wellbeing
-- [About](https://scrolltrace.in/about/): founder Badal Lalwani, contact
+- [How it works](https://app.scrolltrace.in/how-it-works/): what is counted, how time is estimated, limitations
+- [Privacy and permissions](https://app.scrolltrace.in/privacy/): what the app can see, stores and sends
+- [Compare](https://app.scrolltrace.in/compare/): ScrollTrace vs Shortstop, one sec, ScreenZen and Digital Wellbeing
+- [About](https://app.scrolltrace.in/about/): founder Badal Lalwani, contact
