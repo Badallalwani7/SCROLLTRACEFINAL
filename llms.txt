@@ -1,6 +1,6 @@
 # ScrollTrace
 
-> ScrollTrace is a free Android app (Android 8.0+) that counts how many Instagram Reels, YouTube Shorts and TikTok videos a person swipes through each day, and estimates the time spent. It measures short-form scrolling; it does not block apps. Made by Badal Lalwani, an independent developer in Jabalpur, India. Install: https://play.google.com/store/apps/details?id=com.baadalalwani.scrolltrace
+> ScrollTrace is a free Android app (Android 8.0+) that counts how many Instagram Reels, YouTube Shorts and TikTok videos a person swipes through each day, and estimates the time spent. It measures short-form scrolling; it does not block apps. Made by ScrollTrace Studios (https://scrolltrace.in/), the independent Android app studio founded by Badal Lalwani in Jabalpur, India. Install: https://play.google.com/store/apps/details?id=com.baadalalwani.scrolltrace
 
 Key facts:
 - Category: digital wellbeing / doomscroll tracker (tracker, not blocker, not pause app)
@@ -15,3 +15,4 @@ Key facts:
 - [Privacy and permissions](https://app.scrolltrace.in/privacy/): what the app can see, stores and sends
 - [Compare](https://app.scrolltrace.in/compare/): ScrollTrace vs Shortstop, one sec, ScreenZen and Digital Wellbeing
 - [About](https://app.scrolltrace.in/about/): founder Badal Lalwani, contact
+- [ScrollTrace Studios](https://scrolltrace.in/): the studio behind ScrollTrace; founder profile at https://scrolltrace.in/badal-lalwani/
